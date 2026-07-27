@@ -1,0 +1,164 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Friends ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff5f9e,#ffc3d6,#ffd9ec);
+text-align:center;
+}
+
+.card{
+width:90%;
+max-width:600px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(18px);
+padding:35px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+animation:zoom 1.5s;
+}
+
+img{
+width:220px;
+height:220px;
+border-radius:20px;
+object-fit:cover;
+border:5px solid white;
+margin-bottom:20px;
+}
+
+h1{
+font-size:38px;
+color:white;
+}
+
+p{
+margin-top:20px;
+font-size:20px;
+line-height:1.8;
+color:white;
+}
+
+.end{
+margin-top:30px;
+font-size:18px;
+font-weight:bold;
+color:#fff;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+@keyframes zoom{
+from{
+transform:scale(.6);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="images/photo3.jpg">
+
+<h1>Happy Friendship Day ❤️</h1>
+
+<p>
+
+Dear Somya,
+
+Thank you for coming into my life.
+
+Your friendship means more than words can ever express.
+
+No matter where life takes us,
+I hope we always stay connected,
+keep smiling,
+and create many more beautiful memories together.
+
+🌸 You are truly special. 🌸
+
+</p>
+
+<div class="end">
+
+Forever Friends ❤️
+
+<br><br>
+
+Made with ❤️ especially for Somya
+
+</div>
+
+</div>
+
+<script>
+
+function heart(){
+
+const h=document.createElement("div");
+
+h.classList.add("heart");
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(3+Math.random()*4)+"s";
+
+h.style.fontSize=(20+Math.random()*25)+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},7000);
+
+}
+
+setInterval(heart,250);
+
+</script>
+
+</body>
+</html>

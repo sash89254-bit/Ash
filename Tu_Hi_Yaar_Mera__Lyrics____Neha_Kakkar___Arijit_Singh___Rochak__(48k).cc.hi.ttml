@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tt xml:lang="hi" xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" ttp:profile="http://www.w3.org/TR/profile/sdp-us" >
+<head>
+<styling>
+<style xml:id="s1" tts:textAlign="center" tts:extent="90% 90%" tts:origin="5% 5%" tts:displayAlign="after"/>
+<style xml:id="s2" tts:fontSize=".72c" tts:backgroundColor="black" tts:color="white"/>
+</styling>
+<layout>
+<region xml:id="r1" style="s1"/>
+</layout>
+</head>
+<body region="r1">
+<div>
+<p begin="00:00:00.160" end="00:00:12.710" style="s2">[संगीत]</p>
+<p begin="00:00:01.250" end="00:00:30.929" style="s2">लुट राखियां मेरी पूछ रही है नहीं है कि</p>
+<p begin="00:00:12.710" end="00:00:37.200" style="s2">अखियां तेरी धड़कन यह कहते है दिल तेरे</p>
+<p begin="00:00:30.929" end="00:00:44.070" style="s2">बिन ढूढ तू यार मेरा मुझको क्या दुनिया से</p>
+<p begin="00:00:37.200" end="00:00:51.300" style="s2">लेना धड़कन कहती घृत तेरे बिन भड़के रहेगी</p>
+<p begin="00:00:44.070" end="00:00:56.979" style="s2">तू यार मेरा मुझको प्यार दुनिया से लेना</p>
+<p begin="00:00:51.300" end="00:00:56.979" style="s2">[संगीत]</p>
+<p begin="00:00:58.969" end="00:01:09.620" style="s2">है</p>
+<p begin="00:01:00.010" end="00:01:11.340" style="s2">है तू है</p>
+<p begin="00:01:09.620" end="00:01:16.789" style="s2">हुआ है</p>
+<p begin="00:01:11.340" end="00:01:29.429" style="s2">मैं तुझ में रात हुए देरी तुझ में दिल रे</p>
+<p begin="00:01:16.789" end="00:01:37.109" style="s2">लम्हा एक जूनून मैं तो बिन तेरे तु मेरा</p>
+<p begin="00:01:29.429" end="00:01:42.990" style="s2">तु देरी तुझ में मेरे लम्हा जूना मैं तो</p>
+<p begin="00:01:37.109" end="00:01:51.090" style="s2">बिन तेरे मैं तेरे साथ सफर जाना मुझे है</p>
+<p begin="00:01:42.990" end="00:01:57.869" style="s2">किधर के बीच जाए तुझमें झम्मन एक पल की भी</p>
+<p begin="00:01:51.090" end="00:02:07.709" style="s2">अब तो दूरी ना मुझको देना एक सुई यार मेरा</p>
+<p begin="00:01:57.869" end="00:02:11.319" style="s2">मुझको क्या दुनिया से लेना हिस्सा है तू</p>
+<p begin="00:02:07.709" end="00:02:17.219" style="s2">अब तो मेरे दिल धोता</p>
+<p begin="00:02:11.319" end="00:02:22.230" style="s2">कि मुल्क शहद ठहरा हुआ बस मेरी भावनाओं का</p>
+<p begin="00:02:17.219" end="00:02:29.370" style="s2">हिस्सा है तु अब तो मेरे दिल के जज्बात</p>
+<p begin="00:02:22.230" end="00:02:36.489" style="s2">झालू लख्या ड्रॉ हुआ था मेरी बातों को अ</p>
+<p begin="00:02:29.370" end="00:02:45.750" style="s2">कहती है तू सामने में रहना एक तू यार मेरा</p>
+<p begin="00:02:36.489" end="00:02:45.750" style="s2">मुझको क्या दुनिया से लेना मेरा अ</p>
+</div>
+</body>
+</tt>
